@@ -1,8 +1,15 @@
 Welcome to the NICO-software wiki!
 
-## API - Programming Guide
+First Steps to run a NICO robot:
+
+## Installation of NICO-software, environment and api documentation 
 * [Installation](installation)
-* Configuration
-* Getting started
 * [Build API documentation](build-api-documentation)
-* [Full API documentation](api-doc/index.html)
+
+## First Steps
+* Getting started with Emulated robot
+
+## Build your own NICO
+* Will follow soon
+
+
