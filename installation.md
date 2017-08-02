@@ -5,14 +5,9 @@
 The first step is to clone the repository. You can achieve this by using the following command:
 
 ```bash
-git clone https://git.informatik.uni-hamburg.de/wtm-robots-and-equipment/NICO-software.git
+git clone ....
 ``` 
 
-There is also the possibility to use ssh for this procedure. For this you have to [register a ssh key with your gitlab account](https://about.gitlab.com/2014/03/04/add-ssh-key-screencast/) and then use the following command:
-
-```bash
-git clone git@git.informatik.uni-hamburg.de:wtm-robots-and-equipment/NICO-software.git
-``` 
 
 ## Setup api
 
