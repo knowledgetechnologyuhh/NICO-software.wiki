@@ -11,7 +11,9 @@ git clone https://github.com/knowledgetechnologyuhh/NICO-software.git
 
 ## Setup api
 
-The setup for the API consists of multiple steps (installing pypot, running catkin_make etc.). To do all of these tasks automatically a setup script is provided which can be **sourced**:
+The setup for the API consists of multiple steps. There are other python packages to be installed (i.e. pypot, pyserial) and builds made in the NICO api. To build the ROS functionality as well (running catkin_make is started in the installer) make sure that you are in a ros environment (i.e. by "source /opt/ros/indigo/setup.bash" on Ubuntu). 
+
+The start the setup scipt with:
 
 ```bash
    source api/NICO-setup.bash
