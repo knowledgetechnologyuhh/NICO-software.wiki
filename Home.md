@@ -7,7 +7,7 @@ First Steps to run a NICO robot:
 * [Build API documentation](build-api-documentation)
 
 ## First Steps
-* Getting started with Emulated robot
+* Getting started with an emulated robot
 
 ## Build your own NICO
 * Will follow soon
