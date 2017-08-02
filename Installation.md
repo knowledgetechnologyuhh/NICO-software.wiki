@@ -5,7 +5,7 @@
 The first step is to clone the repository. You can achieve this by using the following command:
 
 ```bash
-git clone ....
+git clone https://github.com/knowledgetechnologyuhh/NICO-software.git
 ``` 
 
 
