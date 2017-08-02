@@ -2,7 +2,6 @@ Welcome to the NICO-software wiki!
 
 ## API - Programming Guide
 * [Installation](installation)
-  - Dependencies
 * Configuration
 * Getting started
 * [Build API documentation](build-api-documentation)
