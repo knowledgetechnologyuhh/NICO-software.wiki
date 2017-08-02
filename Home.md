@@ -1,6 +1,6 @@
 Welcome to the NICO-software wiki!
 
-First Steps to run a NICO robot:
+Find here the growing documentation how to install the software, run a simulated robot and how to run a real robot.
 
 ## Installation of NICO-software, environment and api documentation 
 * [Installation](installation)
