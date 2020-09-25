@@ -1,5 +1,8 @@
 # Installation instruction
 
+> **Note:** Due to changes in the setup, versions of the API installed prior to 22.09.2020 should be removed. Please delete the `~/.NICO`, `api/build` and `api/devel` folders and before running the setup script.
+
+
 ## Cloning repository
 
 The first step is to clone the repository. You can achieve this by using the following command:
@@ -23,7 +26,7 @@ Python 3:
 ```
 
 Either setup will generate an activation script that can be sourced
-to use the api without reinstalling or updating packages:
+to use the API without reinstalling or updating packages:
 
 ```bash
    source api/activate.bash
